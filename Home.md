@@ -117,3 +117,17 @@ public interface IClient
 		Task<JSON_UploadLocalFile> UpdateFile(object FileToUP, MClient.UploadTypes TheUpType, string DestinationFileID, string Filename = null, IProgress<ReportStatus> ReportCls = null, ProxyConfig _proxi = null, CancellationToken token = default(CancellationToken));
 	}
 ```
+```vb
+Dim Clnt As MediafireSDK.IClient = New MediafireSDK.MClient("", "xxxxxxxxxxxx", "xxxxxxxxxxx")
+        Dim RSLT = Await Clnt.ListRoot(CB_fileOrFolder.SelectedIndex, Nothing, MediafireSDK.FMutilities.FoldersFilterEnum.public, Nothing, MediafireSDK.FMutilities.FoldersOrderByEnum.name, MediafireSDK.FMutilities.SortEnum.asc, 500, 1)
+
+        If CB_fileOrFolder.SelectedIndex = MediafireSDK.FMutilities.FilesFoldersEnum.folders Then
+            For Each onz In RSLT.response.folder_content.FoldersList
+                DataGridView1.Rows.Add(onz.name, onz.FolderID, onz.total_files, onz.total_folders, onz.total_size, onz.folder_count, onz.file_count)
+            Next
+        Else
+            For Each onz In RSLT.response.folder_content.FilesList
+                DataGridView1.Rows.Add(onz.name, onz.FileID, ISisFunctions.Bytes_To_KbMbGb.SetBytes(onz.size), onz.filetype, onz.mimetype, onz.ImgUrl, onz.links.normal_download)
+            Next
+        End If
+```
