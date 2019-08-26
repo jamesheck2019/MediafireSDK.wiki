@@ -1,6 +1,6 @@
 Welcome to the MediafireSDK wiki!
 
-
+# List of functions:
 ```csharp
 public interface IClient
 	{
@@ -117,6 +117,8 @@ public interface IClient
 		Task<JSON_UploadLocalFile> UpdateFile(object FileToUP, MClient.UploadTypes TheUpType, string DestinationFileID, string Filename = null, IProgress<ReportStatus> ReportCls = null, ProxyConfig _proxi = null, CancellationToken token = default(CancellationToken));
 	}
 ```
+
+# Code simple:
 ```vb
 Dim Clnt As MediafireSDK.IClient = New MediafireSDK.MClient("", "xxxxxxxxxxxx", "xxxxxxxxxxx")
         Dim RSLT = Await Clnt.ListRoot(CB_fileOrFolder.SelectedIndex, Nothing, MediafireSDK.FMutilities.FoldersFilterEnum.public, Nothing, MediafireSDK.FMutilities.FoldersOrderByEnum.name, MediafireSDK.FMutilities.SortEnum.asc, 500, 1)
