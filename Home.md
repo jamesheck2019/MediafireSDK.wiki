@@ -3,6 +3,8 @@ Welcome to the MediafireSDK wiki!
 `Download`
 [https://github.com/jamesheck2019/MediafireSDK/releases](https://github.com/jamesheck2019/MediafireSDK/releases)<br>
 
+![Nuget](https://img.shields.io/nuget/v/DeQmaTech.MediafireSDK?style=plastic)
+
 # List of functions:
 ```csharp
 public interface IClient
