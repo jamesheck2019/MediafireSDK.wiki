@@ -3,7 +3,7 @@ Welcome to the MediafireSDK wiki!
 `Download`
 [https://github.com/jamesheck2019/MediafireSDK/releases](https://github.com/jamesheck2019/MediafireSDK/releases)<br>
 
-![Nuget](https://img.shields.io/nuget/v/DeQmaTech.MediafireSDK?style=plastic)
+[![NuGet version (BlackBeltCoder.Silk)](https://img.shields.io/nuget/v/DeQmaTech.MediafireSDK.svg?style=plastic)](https://www.nuget.org/packages/DeQmaTech.MediafireSDK/)
 
 # List of functions:
 ```csharp
