@@ -63,7 +63,7 @@ Welcome to the MediafireSDK wiki!
 </ul>
 
 # Code simple:
-**get 10 min token**
+**get 10 min token (auto renewed at the end of the time)**
 ```vb
 Dim tkn = Await MediafireSDK.GetToken.Get10MinToken("user", "pass")
 ```
