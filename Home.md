@@ -71,6 +71,9 @@
 	<li>UserSettings</li>
 </ul>
 
+**CodeMap**
+![codemap](https://i.postimg.cc/fLf9xf0d/mf-codemap.png)
+
 # Code simple:
 ```vb.net
     Async Sub Get_10Min_Token()
