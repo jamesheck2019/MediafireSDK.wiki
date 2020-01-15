@@ -5,7 +5,7 @@
 [![NuGet](https://img.shields.io/nuget/v/DeQmaTech.MediafireSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.MediafireSDK)<br>
 
 
-**Features**
+# Features:
 * Assemblies for .NET 4.5.2 and .NET Standard 2.0 and .NET Core 2.1
 * Just one external reference (Newtonsoft.Json)
 * Easy installation using NuGet
@@ -71,7 +71,7 @@
 	<li>UserSettings</li>
 </ul>
 
-**CodeMap**
+# CodeMap:
 ![codemap](https://i.postimg.cc/fLf9xf0d/mf-codemap.png)
 
 # Code simple:
