@@ -20,13 +20,13 @@
 > * Get2YearToken
 
 **Account**
-1. * GetActionToken
-1. * RevokeActionToken
-1. * UserInfo
-1. * SpaceQuota
-1. * UserSettings
-1. * RenewToken
-1. * RenewToken
+> * GetActionToken
+> * RevokeActionToken
+> * UserInfo
+> * SpaceQuota
+> * UserSettings
+> * RenewToken
+> * RenewToken
 
 **Files**
 > * Copy
