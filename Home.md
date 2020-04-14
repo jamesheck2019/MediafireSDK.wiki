@@ -15,61 +15,99 @@
 
 
 # List of functions:
-<ul>
-	<li>ChangeFilePrivacy</li>
-	<li>ChangeFolderPrivacy</li>
-	<li>CheckIfFileExist</li>
-	<li>CopyFile</li>
-	<li>CopyFolder</li>
-	<li>CopyMultipleFiles</li>
-	<li>CopyMultipleFolders</li>
-	<li>CreateNewFolder</li>
-	<li>DeleteFile</li>
-	<li>DeleteFolder</li>
-	<li>DeleteMultipleFiles</li>
-	<li>DeleteMultipleFolders</li>
-	<li>DownloadFile</li>
-	<li>DownloadFileAsStream</li>
-	<li>DownloadMultipleFilesAsZip_premium</li>
-	<li>EmptyRecycleBin</li>
-	<li>FileMetadata</li>
-	<li>FolderMetadata</li>
-	<li>Get10MinToken</li>
-	<li>Get2YearToken</li>
-	<li>GetActionToken</li>
-	<li>GetFileLinks</li>
-	<li>GetFilesDownloadUrlAsZip</li>
-	<li>GetMultipleFilesLinks</li>
-	<li>ListFolder</li>
-	<li>ListRecycleBin</li>
-	<li>ListRoot</li>
-	<li>MoveFile</li>
-	<li>MoveFolder</li>
-	<li>MoveMultipleFiles</li>
-	<li>MoveMultipleFolders</li>
-	<li>MultipleFilesMetadata</li>
-	<li>OneTimeUseUrl</li>
-	<li>RenameFile</li>
-	<li>RenameFolder</li>
-	<li>RenewToken</li>
-	<li>RenewToken</li>
-	<li>ReplaceFile</li>
-	<li>ResizeDirectImageUrl</li>
-	<li>RevokeActionToken</li>
-	<li>RootMetadata</li>
-	<li>SearchFolder</li>
-	<li>SearchRoot</li>
-	<li>SpaceQuota</li>
-	<li>TrashFile</li>
-	<li>TrashFolder</li>
-	<li>TrashMultipleFiles</li>
-	<li>TrashMultipleFolders</li>
-	<li>UpdateFile</li>
-	<li>UploadLocalFile</li>
-	<li>UploadRemoteFile</li>
-	<li>UserInfo</li>
-	<li>UserSettings</li>
-</ul>
+**Authentication**
+> * Get10MinToken
+> * Get2YearToken
+
+**Account**
+1. * GetActionToken
+1. * RevokeActionToken
+1. * UserInfo
+1. * SpaceQuota
+1. * UserSettings
+1. * RenewToken
+1. * RenewToken
+
+**Files**
+> * Copy
+> * Delete
+> * Metadata
+> * Move
+> * Trash
+> * DownloadAsZip
+> * GetDownloadUrlAsZip
+
+**File**
+> * Copy
+> * Delete
+> * Metadata
+> * Move
+> * Rename
+> * ReplaceWith
+> * Trash
+> * Update
+> * Download
+> * DownloadLarge
+> * DownloadAsStream
+
+**Folders**
+> * Copy
+> * Delete
+> * Move
+> * Trash
+> * DownloadAsZip
+> * GetDownloadUrlAsZip
+
+**Folder**
+> * Copy
+> * Create
+> * Delete
+> * Exists
+> * ListFiles
+> * ListFolders
+> * Metadata
+> * Move
+> * Rename
+> * Search
+> * Trash
+> * GetFileMetadataByFilename
+> * GetFolderMetadataByFoldername
+
+**RecycleBin**
+> * Empty
+> * ListFiles
+> * ListFolders
+
+**Root**
+> * GetRootID
+> * ListFiles
+> * ListFolders
+> * Search
+> * ListPrivateFiles
+> * ListPrivateFolders
+> * ListPublicFiles
+> * ListPublicFolders
+
+**Share**
+> * ChangeFilePrivacy
+> * ChangeFolderPrivacy
+> * GetFileLinks
+> * GetFileOneTimeUseUrl
+> * GetFilesLinks
+> * ListPrivateFiles
+> * ListPrivateFolders
+> * ListPublicFiles
+> * ListPublicFolders
+
+**Data**
+> * File
+> * Files
+> * Folder
+> * Folders
+> * Root
+> * ResizeDirectImageUrl
+> * DownloadFile
+
 
 # CodeMap:
 ![codemap](https://i.postimg.cc/fLf9xf0d/mf-codemap.png)
